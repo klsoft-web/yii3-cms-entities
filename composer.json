@@ -1,0 +1,51 @@
+{
+    "name": "klsoft/yii3-cms-entities",
+    "type": "library",
+    "description": "The package provides the entities required for creating websites managed by Yii3 CMS",
+    "homepage": "https://github.com/klsoft-web/yii3-cms-entities",
+    "keywords": [
+        "yii3",
+        "yii3-cms",
+        "yii3-cms-entities"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "klsoft/yii3-doctrine": "^1.0.1",
+        "klsoft/yii3-cache-doctrine": "^1.0.0",
+        "klsoft/yii3-rbac-doctrine": "^1.0.0",
+        "symfony/uid": "^7.4.4"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.3",
+        "phpstan/phpstan-doctrine": "^2.1",
+        "phpunit/phpunit": "^11.5.58",
+        "yiisoft/di": "^1.5",
+        "friendsofphp/php-cs-fixer": "^3.95"
+    },
+    "extra": {
+        "config-plugin-options": {
+            "source-directory": "config"
+        },
+        "config-plugin": {
+            "di": "di.php"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Klsoft\\Yii3CmsEntities\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Klsoft\\Yii3CmsEntities\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit --display-deprecations",
+        "cs-fix": "php-cs-fixer fix"
+    }
+}
